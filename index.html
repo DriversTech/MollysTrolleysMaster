@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molly's Trolleys | Private Rentals & Community Tours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Molly's Trolleys</a>
+            <nav class="nav-links">
+                <a href="#rentals">Private Rentals</a>
+                <a href="#events">Community Events</a>
+                <a href="#book" class="nav-cta">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section" style="background-image: url('YOUR_IMAGE_FILENAME_HERE.webp');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Reliable Shuttles & Unforgettable Tours</h1>
+            <p>Your premier choice for private group transportation and local adventures in Indiana.</p>
+            <a href="#book" class="btn-primary">Reserve Your Ride</a>
+        </div>
+    </section>
+
+    <!-- Private Rentals Section -->
+    <section id="rentals" class="content-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Private Bus & Taxi Rentals</h2>
+                <p>Custom travel solutions with professional drivers for any occasion.</p>
+            </div>
+            <div class="grid-split">
+                <!-- NOTE: Insert your private rental image below -->
+                <div class="image-box" style="background-image: url('YOUR_RENTAL_IMAGE_HERE.webp');"></div>
+                <div class="text-box">
+                    <h3>Tailored for Your Group</h3>
+                    <p>Whether it's a wedding party, corporate outing, wine tour, or a night out on the town, our modern shuttle buses ensure your group travels together safely and in style.</p>
+                    <ul class="feature-list">
+                        <li>Experienced, professional drivers</li>
+                        <li>Flexible scheduling tailored to your itinerary</li>
+                        <li>Spacious, comfortable seating for your entire party</li>
+                    </ul>
+                    <a href="#book" class="btn-secondary">Inquire About Private Rates</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Events Section -->
+    <section id="events" class="content-section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Community Event Tours</h2>
+                <p>Hop on board for seasonal local experiences and public excursions.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <!-- NOTE: Insert event thumbnail 1 below -->
+                    <div class="card-img" style="background-image: url('YOUR_EVENT_IMAGE_1_HERE.webp');"></div>
+                    <div class="card-content">
+                        <h3>Holiday Light Tours</h3>
+                        <p>Experience the magic of the season with our festive winter light tours through top local neighborhoods.</p>
+                        <a href="#book" class="card-link">Save Your Seat &rarr;</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <!-- NOTE: Insert event thumbnail 2 below -->
+                    <div class="card-img" style="background-image: url('YOUR_EVENT_IMAGE_2_HERE.webp');"></div>
+                    <div class="card-content">
+                        <h3>Historical & Haunted Tours</h3>
+                        <p>Uncover local history and spooky legends on our immersive evening sightseeing events.</p>
+                        <a href="#book" class="card-link">Save Your Seat &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="book" class="content-section booking-section">
+        <div class="container-narrow">
+            <div class="section-title">
+                <h2>Request Booking Info</h2>
+                <p>Fill out the details below, and Molly will get back to you directly with availability.</p>
+            </div>
+            <!-- Hook this action URL to your Google Forms submission endpoint -->
+            <form class="booking-form" action="YOUR_GOOGLE_FORM_ACTION_URL" method="POST">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="entry.XXXXXX" required placeholder="Jane Doe">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="entry.XXXXXX" required placeholder="(555) 000-0000">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="party-size">Party Size</label>
+                        <input type="number" id="party-size" name="entry.XXXXXX" required placeholder="10">
+                    </div>
+                    <div class="form-group">
+                        <label for="event-type">Service / Event Type</label>
+                        <select id="event-type" name="entry.XXXXXX" required>
+                            <option value="">Select an option...</option>
+                            <option value="Private Rental">Private Rental</option>
+                            <option value="Holiday Lights Tour">Holiday Lights Tour</option>
+                            <option value="Haunted / Historical Tour">Haunted / Historical Tour</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="date">Requested Date</label>
+                    <input type="date" id="date" name="entry.XXXXXX" required>
+                </div>
+                <button type="submit" class="btn-submit">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Molly's Trolleys. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
